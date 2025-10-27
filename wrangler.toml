@@ -3,9 +3,9 @@ main = "dist/index.js"
 compatibility_date = "2025-04-09"
 compatibility_flags = ["nodejs_compat"]
 [vars]
-BASE_URL = "zsz2478.cn57.ug.link/"
+BASE_URL = "https://zsz2478.cn57.ug.link"
 PORT = "8090"
-USERNAME = "zsz2478"
+USERNAME = "admins"
 
 [[kv_namespaces]]
 binding = "UGLINK_CACHE"
